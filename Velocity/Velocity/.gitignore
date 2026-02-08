@@ -1,0 +1,46 @@
+# Xcode
+#
+# gitignore contributors: use the `git check-ignore -v .` command
+# to debug why a file is ignored.
+
+# Build artifacts
+build/
+DerivedData/
+
+# Personal settings
+xcuserdata/
+
+# Architecture / Settings
+*.moved-aside
+*.xcuserstate
+
+# Swift Package Manager
+#
+# Add this line if you want to avoid checking in your shared dependencies
+.swiftpm/xcode/package.xcworkspace/contents.xcworkspacedata
+.build/
+
+# macOS
+#
+# General macOS files
+.DS_Store
+*.swp
+*.lock
+
+# User-specific Xcode settings
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+
+# XCSharedData
+# If you have shared schemes, you might want to UNCOMMENT the line below
+# !xcshareddata/
+
+# CocoaPods (if you decide to use it later)
+#
+# Pods/
+# *.xcworkspace
+
+# Carthage (if you decide to use it later)
+#
+# Carthage/Build/
